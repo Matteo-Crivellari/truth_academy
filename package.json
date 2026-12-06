@@ -1,0 +1,27 @@
+{
+  "name": "truth-academy",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "dev": "next dev --hostname 127.0.0.1 --port 3147",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 3147"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "private": true,
+  "overrides": {
+    "tslib": "2.8.1"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "https://registry.npmjs.org/@electric-sql/pglite/-/pglite-0.3.14.tgz",
+    "next": "^16.4.2",
+    "pg": "^8.23.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  }
+}
