@@ -14,7 +14,7 @@ insert into academy.lessons values
 ('video-03','basi-vendita',3,'La trattativa completa','Collegare accoglienza, analisi, proposta, obiezioni e chiusura.','Accogli, raccogli le esigenze, riepiloga e presenta una soluzione motivata. Quando emerge un’obiezione, riconoscila e fai una domanda per chiarirla. Chiudi concordando il prossimo passo con il cliente, anche quando decide di pensarci.',5);
 
 insert into academy.media (lesson_id,kind,label,url,demo)
-select id,'video','Video dimostrativo','/demo-academy.mp4',true from academy.lessons;
+select id,'video','Video dimostrativo','/demo-academy.webm',true from academy.lessons;
 
 insert into academy.quizzes (lesson_id,pass_percent)
 select id, 75 from academy.lessons;
